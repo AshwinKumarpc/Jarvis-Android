@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">JARVIS</string>
+    <string name="accessibility_description">Lets JARVIS press Back, Home and Send, tap buttons and type text when you ask by voice. It acts only on commands you speak. Nothing is recorded or sent anywhere by this service.</string>
+</resources>
