@@ -7,6 +7,7 @@ plugins {
 android {
     namespace = "com.example.jarvis"
     compileSdk = 35
+
     defaultConfig {
         applicationId = "com.example.jarvis"
         minSdk = 26
@@ -14,9 +15,24 @@ android {
         versionCode = 1
         versionName = "1.0"
     }
-    buildFeatures { compose = true }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+
+    kotlinOptions {
+        jvmTarget = "17"
+    }
+
+    buildFeatures {
+        compose = true
+    }
+
     buildTypes {
-        release { isMinifyEnabled = false }
+        release {
+            isMinifyEnabled = false
+        }
     }
 }
 
